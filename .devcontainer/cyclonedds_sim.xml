@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CycloneDDS profile for simulation: same as cyclonedds_profile.xml but this host only, no robot peer. -->
+<CycloneDDS xmlns="https://cdds.io/config">
+  <Domain id="any">
+
+    <General>
+      <Interfaces>
+        <NetworkInterface name="lo" autodetermine="false" multicast="true"/>
+      </Interfaces>
+
+      <AllowMulticast>spdp</AllowMulticast>
+      <EnableMulticastLoopback>true</EnableMulticastLoopback>
+
+      <FragmentSize>8000B</FragmentSize>
+      <MaxMessageSize>8500B</MaxMessageSize>
+    </General>
+
+    <Discovery>
+      <ParticipantIndex>auto</ParticipantIndex>
+      <MaxAutoParticipantIndex>100</MaxAutoParticipantIndex>
+      <Peers>
+        <Peer Address="localhost"/>
+      </Peers>
+    </Discovery>
+
+    <Internal>
+      <SocketReceiveBufferSize min="32MB"/>
+      <SocketSendBufferSize min="32MB"/>
+      <MaxSampleSize>100MB</MaxSampleSize>
+
+      <DefragUnreliableMaxSamples>64</DefragUnreliableMaxSamples>
+      <DefragReliableMaxSamples>64</DefragReliableMaxSamples>
+      <PrimaryReorderMaxSamples>1024</PrimaryReorderMaxSamples>
+      <DeliveryQueueMaxSamples>1024</DeliveryQueueMaxSamples>
+
+      <Watermarks>
+        <WhcHigh>64MB</WhcHigh>
+      </Watermarks>
+      <MaxQueuedRexmitBytes>64MB</MaxQueuedRexmitBytes>
+      <MaxQueuedRexmitMessages>1024</MaxQueuedRexmitMessages>
+    </Internal>
+
+  </Domain>
+</CycloneDDS>

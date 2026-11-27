@@ -1,0 +1,101 @@
+{
+    "open": {
+        "hand_motor_joint": 1.1,
+        "hand_l_spring_proximal_joint": 0.0,
+        "hand_r_spring_proximal_joint": 0.0
+    },
+    "close": {
+        "hand_motor_joint": 0.0,
+        "hand_l_spring_proximal_joint": 0.0,
+        "hand_r_spring_proximal_joint": 0.0
+    },
+    "fingertip": [
+        3.8542034627497834e-05,
+        0.012762750457861016,
+        0.0465866239275739
+    ],
+    "sweep_volume": {
+        "extents": [
+            0.12198828765830524,
+            0.03499269006098871,
+            0.009100678173926964
+        ],
+        "offset": [
+            3.8542034627497834e-05,
+            0.012762750457861016,
+            0.0465866239275739
+        ],
+        "extents2": [
+            0.0703954692999966,
+            0.03499269006098871,
+            0.009100678173926957
+        ],
+        "offset2": [
+            3.8542034627497834e-05,
+            0.012762750457861002,
+            0.0745116119719489
+        ]
+    },
+    "links": [
+        "base_link",
+        "hand_palm_link",
+        "hand_motor_dummy_link",
+        "hand_l_proximal_link",
+        "hand_l_spring_proximal_link",
+        "hand_l_mimic_distal_link",
+        "hand_l_distal_link",
+        "hand_l_finger_tip_frame",
+        "hand_l_finger_vacuum_frame",
+        "hand_r_proximal_link",
+        "hand_r_spring_proximal_link",
+        "hand_r_mimic_distal_link",
+        "hand_r_distal_link",
+        "hand_r_finger_tip_frame",
+        "hand_camera_frame",
+        "hand_camera_gazebo_frame"
+    ],
+    "standoff": [
+        0.0,
+        0.004550339086963482
+    ],
+    "symmetric": true,
+    "type": "parallel_2f",
+    "bbox": [
+        [
+            -0.0981603813077555,
+            -0.043499434890691184,
+            -0.05194864687222145
+        ],
+        [
+            0.0918830903550002,
+            0.03199998700898144,
+            0.055313158135258854
+        ]
+    ],
+    "base_rotation": [
+        [
+            -4.2862637970157366e-16,
+            1.0,
+            0.0,
+            0.0
+        ],
+        [
+            -1.0,
+            -4.2862637970157366e-16,
+            0.0,
+            0.0
+        ],
+        [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+        ],
+        [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+        ]
+    ]
+}
